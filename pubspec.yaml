@@ -1,0 +1,40 @@
+name: my_flutter_app
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter 
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+  permission_handler: ^11.4.0
+  provider: ^6.0.0
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Declare assets here (assets folder inside lib)
+  assets:
+    - lib/assets/images/     # Include all images inside lib/assets/images/
+    - lib/assets/fonts/      # Include all fonts inside lib/assets/fonts/
+
+  # Optional: If you need custom fonts, add them here.
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: lib/assets/fonts/Roboto-Regular.ttf
+        - asset: lib/assets/fonts/Roboto-Bold.ttf
